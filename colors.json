@@ -1,0 +1,22 @@
+{
+  "colors": [
+    {"id": "pomegranate", "title": {"en": "Pomegranate", "ar": "رمّاني"}, "style": "expressive",
+     "bg": "#3A0F1C", "text": "#FFE3E6", "accent": "#FF5D73", "onAccent": "#2A0610", "tertiary": "#F2B880",
+     "alt": "#FFDDE1", "altText": "#3A0F1C", "wallTop": "#A8324A", "wallBottom": "#3D0C1B"},
+    {"id": "pistachio", "title": {"en": "Pistachio", "ar": "فستقي"}, "style": "expressive",
+     "bg": "#F1F6DF", "text": "#26331A", "dim": "#5A6848", "accent": "#5F8A2B", "tertiary": "#C98F4E",
+     "alt": "#2F4020", "altText": "#EEF6D8", "wallTop": "#A9C47A", "wallBottom": "#5E7F3C"},
+    {"id": "turquoise", "title": {"en": "Turquoise", "ar": "فيروزي"}, "style": "expressive",
+     "bg": "#06343A", "text": "#DDFBF7", "accent": "#2FD9C4", "tertiary": "#F4C95D",
+     "alt": "#CFF5EF", "altText": "#06343A", "wallTop": "#1C8F93", "wallBottom": "#05262E"},
+    {"id": "saffron", "title": {"en": "Saffron Night", "ar": "ليل الزعفران"}, "style": "minimal",
+     "bg": "#191A2E", "text": "#FFF3DC", "accent": "#FFB020", "tertiary": "#E8705A",
+     "alt": "#FFE9BF", "altText": "#191A2E", "wallTop": "#4A3D7A", "wallBottom": "#12132A"},
+    {"id": "rose-glass", "title": {"en": "Rose Glass", "ar": "زجاج وردي"}, "style": "glass", "dark": true,
+     "bg": "#73401F38", "text": "#FFF0F6", "accent": "#FF8FBE", "onAccent": "#3A0F26", "tertiary": "#C9A7FF",
+     "alt": "#E6FFE3EF", "altText": "#40182E", "wallTop": "#B85C8E", "wallBottom": "#3A1B45"},
+    {"id": "date-palm", "title": {"en": "Date Palm", "ar": "تمري"}, "style": "minimal",
+     "bg": "#FBF1E3", "text": "#3B2416", "dim": "#7A5B45", "accent": "#A6532B", "tertiary": "#6F8450",
+     "alt": "#4A2C1B", "altText": "#FCEFDC", "wallTop": "#D9A671", "wallBottom": "#8A5230"}
+  ]
+}
