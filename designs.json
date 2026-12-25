@@ -1,0 +1,18 @@
+{
+  "designs": [
+    {
+      "id": "porthole", "size": "2x2", "cat": "photo", "theme": "ocean", "tap": "photo",
+      "title": { "en": "Porthole", "ar": "نافذة السفينة" },
+      "desc": { "en": "Your photo through a ship's window", "ar": "صورتك من نافذة سفينة" },
+      "layers": [
+        { "type": "circle", "x": 50, "y": 50, "r": 48, "color": "#F3DFA8", "to": "#94682A", "dir": "d", "shadow": 2 },
+        { "type": "circle", "x": 50, "y": 50, "r": 42, "stroke": "#7A5522", "width": 0.8 },
+        { "type": "ticks", "x": 50, "y": 50, "r": 45.2, "n": 12, "len": 0.2, "width": 3.4, "color": "#7A5522" },
+        { "type": "ticks", "x": 50, "y": 50, "r": 45, "n": 12, "len": 0.2, "width": 2, "color": "#FFF1C9" },
+        { "type": "photo", "x": 50, "y": 50, "r": 38, "stroke": "#5E4119", "width": 1.6 },
+        { "type": "rect", "x": 33, "y": 70, "w": 34, "h": 13, "r": 6.5, "color": "black", "alpha": 0.5 },
+        { "type": "text", "text": "{time}", "x": 50, "y": 76.5, "middle": true, "align": "center", "size": 9, "font": "semibold", "color": "white" }
+      ]
+    }
+  ]
+}
